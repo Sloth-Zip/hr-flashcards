@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR Flashcards</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>HR Flashcards</h1>
+  <p class="sub">Tap the card to see the meaning.</p>
+
+  <label for="topic">Topic</label>
+  <select id="topic"></select>
+
+  <p id="progress" aria-live="polite"></p>
+
+  <button id="card" type="button" aria-live="polite"></button>
+
+  <div class="row">
+    <button id="again" type="button">Still learning</button>
+    <button id="known" type="button">I know this</button>
+  </div>
+  <div class="row">
+    <button id="shuffle" type="button">Shuffle</button>
+    <button id="reset" type="button">Reset progress</button>
+  </div>
+</main>
+<script src="cards.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

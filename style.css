@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f5f7; color: #1d2430; }
+main { max-width: 32rem; margin: 0 auto; padding: 2rem 1rem; text-align: center; }
+h1 { margin-bottom: .25rem; }
+.sub { margin-top: 0; color: #596275; }
+select, button { font: inherit; padding: .6rem .9rem; border: 1px solid #c5cad5; border-radius: .5rem; background: #fff; color: inherit; cursor: pointer; }
+#card { display: block; width: 100%; min-height: 14rem; margin: 1rem 0; padding: 1.5rem; font-size: 1.4rem; line-height: 1.4; }
+#card.flipped { background: #e8f0ff; font-size: 1.15rem; }
+.row { display: flex; gap: .5rem; justify-content: center; margin-bottom: .5rem; }
+.row button { flex: 1; }
+button:disabled { opacity: .5; cursor: default; }
