@@ -8,6 +8,8 @@ A small web app for learning common Human Resources terms.
 
 **[Try it live](https://sloth-zip.github.io/hr-flashcards/)**
 
+[![Preview of Hr Flashcards](https://sloth-zip.github.io/previews/hr-flashcards.jpg)](https://sloth-zip.github.io/hr-flashcards/)
+
 ## Features
 - 18 cards across Hiring, Training, Performance, and Pay and people
 - Tap a card to see its meaning
