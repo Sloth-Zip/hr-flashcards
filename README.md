@@ -25,3 +25,7 @@ Edit `cards.js`. Each card is `[topic, term, meaning]`.
 
 ## Built with
 HTML, CSS and JavaScript.
+
+## Themes
+
+Pick violet, midnight or emerald and cream from the dots on the page. Tap empty space for a splash.
